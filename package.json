@@ -1,0 +1,32 @@
+{
+  "name": "dealforge",
+  "version": "1.0.0",
+  "main": "server.js",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "build": "cd client && npm install && npm run build",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "saas",
+    "landing-page",
+    "dealforge",
+    "creator-economy",
+    "social-media-automation"
+  ],
+  "author": "Dealforge Team",
+  "license": "ISC",
+  "description": "Dealforge - Automate your casino deals across social media.",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "better-sqlite3": "^12.6.2",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
+    "dotenv": "^17.3.1",
+    "express": "^4.22.1",
+    "jsonwebtoken": "^9.0.3"
+  }
+}
